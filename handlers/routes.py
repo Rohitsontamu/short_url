@@ -8,6 +8,8 @@ from middlewares.rate_limiter import RateLimiter
 from middlewares.logger import setup_logger
 
 app = Flask(__name__, template_folder='../web')
+from prometheus_flask_exporter import PrometheusMetrics
+metrics = PrometheusMetrics(app)
 queries = URLQueries()
 rate_limiter = RateLimiter()
 logger = setup_logger()
