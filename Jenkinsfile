@@ -68,7 +68,7 @@ pipeline {
 
     post {
         always {
-            sh "docker image prune -f || true"
+            sh "docker image prune -af || true"
         }
     }
 }
