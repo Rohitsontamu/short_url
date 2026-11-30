@@ -7,7 +7,7 @@ pipeline {
         ECR_REPO       = "short-url-app"
         IMAGE_URI      = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/${ECR_REPO}"
         IMAGE_TAG      = "${BUILD_NUMBER}"
-        APP_EC2_IP     = "54.66.56.201"
+        APP_EC2_IP     = "16.179.150.80"
     }
 
     stages {
