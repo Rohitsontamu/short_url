@@ -33,3 +33,4 @@ gunicorn==21.2.0
 
 # Splunk HEC integration (if needed)
 splunk-hec-handler
+prometheus-flask-exporter
